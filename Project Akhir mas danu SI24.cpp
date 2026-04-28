@@ -321,6 +321,7 @@ int main()
         cin >> menu;
         cout << " " << endl;
         cout << "==========================" << endl;
+        cout << "ferdyan" << endl;
 
         switch (menu)
         {
